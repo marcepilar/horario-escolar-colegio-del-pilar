@@ -1,7 +1,7 @@
 {
-  "version": "V1.0.5",
+  "version": "V1.0.6",
   "app": "Horario Escolar · Colegio del Pilar · DEMO NO OFICIAL",
-  "updated": "2026-11-23",
+  "updated": "2026-11-26",
   "status": "PRUEBA",
-  "notes": "Selector de idiomas ES/EN/PT/FR/DE/IT, traducción de materias y navegación, ayuda localizada. No publicar hasta aprobación."
+  "notes": "Banner compacto a ancho completo, emblema de la versión base conservado y aviso DEMO inferior traducible. Sin alterar cursos, horarios ni funciones. Requiere revisión en dispositivo físico antes de aprobar."
 }

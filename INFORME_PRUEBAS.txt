@@ -1,16 +1,29 @@
-AUDITORÍA · Colegio del Pilar V1.0.5 DE PRUEBA
+COLEGIO DEL PILAR — HORARIO ESCOLAR V1.0.6 DE PRUEBA
+Fecha: 26/11/2026
 
-Origen: V1.0.4. Banner, escudo, iconos, manifest y materias/horarios conservados (comparación de bytes/datos).
-Idiomas: Español, English, Português, Français, Deutsch, Italiano.
-Pruebas Chromium a 360 px: 6/6 idiomas, selector con ✓, días y materias traducidos, recreos,
-5 controles en una sola fila, sin desplazamiento horizontal.
-Indicadores clase/recreo en curso: ambos comprobados en los 6 idiomas con reloj simulado.
-Estado, curso, idioma, tema: comprobados con almacenamiento simulado dentro del navegador.
-No se verificó la actualización de service worker desde la versión ya publicada ni en un dispositivo físico.
-No se modificó ningún otro proyecto ni se publicó este paquete en GitHub.
+OBJETIVO
+Rediseñar exclusivamente el encabezado conforme a las DEMO recientes:
+- Banner ocupando todo el ancho, con escudo de la versión V1.0.5 conservado.
+- Un único borde redondeado exterior; sin marco interior ni tarjeta blanca.
+- Leyenda DEMO integrada abajo, con traducción en seis idiomas.
 
-Para publicar tras aprobar en el teléfono:
-1) Extraer todos los archivos del ZIP.
-2) Reemplazar los archivos en la raíz del repositorio GitHub Pages de este colegio.
-3) Mantener el nombre del repositorio y la URL; NO subir el ZIP como un solo archivo.
-4) Confirmar la versión y el funcionamiento en móvil, y verificar la actualización de la caché.
+ORIGEN
+Paquete completo V1.0.5 (17 archivos incluidas vistas, iconos, PWA, QR, manifest y cache). Todos sus recursos operativos fueron conservados.
+
+COMPROBACIONES REALIZADAS EN CHROMIUM (HTML autónomo cargado en la página)
+- 320 px: banner 114 px de alto, sin desbordamiento horizontal, cinco botones visibles, sin errores JS.
+- 360 px: banner 126 px de alto, sin desbordamiento horizontal, cinco botones visibles, sin errores JS.
+- 412 px: banner 144 px de alto, sin desbordamiento horizontal, cinco botones visibles, sin errores JS.
+- ES/EN/PT/FR/DE/IT: título y aviso DEMO traducidos, ✓ marcado en idioma activo, materia visible al abrir lunes traducida.
+- Selector curso: 4.º B seleccionado.
+- Temas: Dark Blue, Claro, Dark cambiados correctamente.
+- HTML Ayuda muestra V1.0.6; version.json y nombre caché de service worker V1.0.6.
+- Integridad ZIP: archivos presentes y CRC correcto.
+
+LIMITACIONES
+El entorno restringe el acceso del navegador a localhost y no permitió comprobar el service worker sobre HTTPS ni la actualización de una PWA ya instalada.
+No se realizaron pruebas físicas en Samsung A71.
+No se publicó en GitHub Pages.
+
+ESTADO
+V1.0.6 DE PRUEBA. Última estable previamente aprobada: V1.0.5.

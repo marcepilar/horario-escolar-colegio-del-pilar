@@ -987,7 +987,7 @@ body.theme-blue .fixed-label{color:#ffb2bd;}
  .school-brand-card img.school-brand-crest{height:61px!important;}
 }
 
-/* Colegio del Pilar V1.0.5 — misma composición inferior que North Hills V1.0.3
+/* Colegio del Pilar V1.0.6 — misma composición inferior que North Hills V1.0.3
    y Chesterton V1.4.42. Banner e identidad de St. Matthew’s sin cambios. */
 .header-text{min-width:0;display:flex!important;align-items:baseline!important;justify-content:space-between!important;gap:10px;width:100%;}
 .header-text h1{min-width:0;flex:1 1 auto;white-space:nowrap!important;overflow:visible!important;text-overflow:clip!important;}
@@ -1047,6 +1047,17 @@ body.theme-light .header-year{color:#205A87!important}
 #languageOverlay .lang-choice.active{border-color:var(--accent);background:var(--shade);color:var(--accent)}
 #languageOverlay .lang-choice .lang-mark{font-size:19px;font-weight:900;min-width:18px;text-align:right}
 
+
+/* V1.0.6 — Encabezado compacto, full-bleed, mismo criterio visual que otras DEMO */
+.school-brand{display:block!important;width:100%!important;max-width:100%!important;padding:0!important;margin:0!important;min-height:0!important;background:transparent!important;border:0!important;box-shadow:none!important;overflow:visible!important;}
+.school-brand .school-brand-card{box-sizing:border-box!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;padding:0!important;width:100%!important;max-width:100%!important;min-width:0!important;height:auto!important;min-height:0!important;border:1.4px solid #bb6872!important;border-radius:27px!important;background:#190b1c!important;box-shadow:0 5px 18px rgba(0,0,0,.24)!important;overflow:hidden!important;}
+.school-brand .school-brand-main{display:block!important;flex:0 0 auto!important;width:100%!important;max-width:100%!important;min-width:0!important;min-height:0!important;padding:0!important;margin:0!important;overflow:hidden!important;}
+.school-brand .school-brand-card .school-brand-main img.school-brand-logo{box-sizing:border-box!important;display:block!important;width:100%!important;max-width:100%!important;max-height:none!important;height:auto!important;aspect-ratio:10/3!important;object-fit:fill!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;filter:none!important;}
+.school-brand .school-brand-card .school-ident{display:flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;width:100%!important;max-width:100%!important;min-width:0!important;height:24px!important;min-height:24px!important;padding:0 4px!important;margin:0!important;background:linear-gradient(90deg,#1e0b1e 0%,#320e25 52%,#1e0b1e 100%)!important;}
+.school-brand .school-brand-card .school-ident small{display:block!important;flex:0 1 auto!important;width:auto!important;max-width:100%!important;padding:0!important;margin:0!important;color:#f3dfe1!important;font-family:inherit!important;font-size:clamp(7px,1.8vw,10px)!important;line-height:1.1!important;font-weight:800!important;letter-spacing:0!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;text-align:center!important;text-shadow:none!important;}
+body.theme-light .school-brand .school-brand-card{background:#190b1c!important;border-color:#bb6872!important;}
+@media(max-width:380px){.school-brand .school-brand-card .school-ident{height:22px!important;min-height:22px!important;}}
+
 </style>
 </head>
 <body class="theme-blue">
@@ -1054,10 +1065,9 @@ body.theme-light .header-year{color:#205A87!important}
  <div class="school-brand" aria-label="Vista de demostración no oficial para Colegio del Pilar">
   <div class="school-brand-card">
     <div class="school-brand-main">
-      <img class="school-brand-crest" src="./escudo-colegio-del-pilar.png" alt="Escudo del Colegio del Pilar, redibujado para esta demostración" width="1067" height="1250" decoding="async">
-      <span class="school-brand-name">Colegio del Pilar</span>
+      <img class="school-brand-logo" src="banner-colegio-del-pilar-v106.png" alt="Banner de demostración Colegio del Pilar, con emblema institucional" width="1600" height="480" decoding="async">
     </div>
-    <div class="school-ident"><small>DEMO COMERCIAL · NO OFICIAL · HORARIOS FICTICIOS</small></div>
+    <div class="school-ident"><small>DEMO NO OFICIAL · HORARIOS FICTICIOS</small></div>
   </div>
 </div>
  <header class="header">
@@ -1187,7 +1197,7 @@ const themes=['theme-blue','theme-light','theme-dark'];
 // Cambiar SCHOOL_CYCLE_YEAR al incorporar los horarios del nuevo ciclo lectivo.
 // No depende del 1 de enero ni de la fecha del dispositivo.
 const SCHOOL_CYCLE_YEAR=2027;
-const APP_VERSION='V1.0.5';
+const APP_VERSION='V1.0.6';
 $('helpAppVersion').textContent=APP_VERSION;
 const themeIcons={
   'theme-blue': "<span class=\"theme-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" focusable=\"false\"><defs><linearGradient id=\"waningBlue\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#D0F1FF\"/><stop offset=\".45\" stop-color=\"#81C8FF\"/><stop offset=\"1\" stop-color=\"#3087EA\"/></linearGradient></defs><path transform=\"rotate(11 12 12)\" d=\"M12 2.3 A9.7 9.7 0 0 0 12 21.7 C5.05 17.25 5.05 6.75 12 2.3Z\" fill=\"url(#waningBlue)\" stroke=\"#A9DCFF\" stroke-width=\".36\" stroke-linejoin=\"round\"/></svg></span>",
@@ -1638,7 +1648,7 @@ function localizeUI(){
  $('scheduleStatus').textContent=SCHOOL_DEMO?t.demo:(isLoadedCourse()?t.fixed:t.unloaded);
  const hint=document.querySelector('.hint span');if(hint)hint.textContent=t.hint;
  const noticeBanner=document.querySelector('.school-ident small');
- if(noticeBanner)noticeBanner.textContent=(SCHOOL_NAME==='Colegio del Pilar'?t.demoBannerCommercial:t.demoBanner);
+ if(noticeBanner)noticeBanner.textContent=t.demoBanner;
  cards.forEach((card,i)=>{
   const name=I18N_DAYS[activeLang][i];
   const title=card.querySelector('.day-title');if(title)title.textContent=name;
